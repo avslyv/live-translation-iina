@@ -39,7 +39,7 @@ rich==15.0.0
 safetensors==0.8.0
 scipy==1.17.1
 sentencepiece==0.2.1
-setuptools==81.0.0
+setuptools==84.1.0
 shellingham==1.5.4
 silero-vad==6.2.1
 sounddevice==0.5.5

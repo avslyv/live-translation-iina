@@ -30,7 +30,7 @@ PyYAML==6.0.3
 regex==2026.11.15
 requests==2.34.2
 scipy==1.18.1
-setuptools==84.2.1
+setuptools==84.1.0
 sympy==1.14.0
 tiktoken==0.14.0
 torch==2.15.0
